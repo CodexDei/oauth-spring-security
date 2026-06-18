@@ -113,7 +113,7 @@ public class SecurityConfig {
                 .scope("write")
                 .scope(OidcScopes.OPENID)
                 .scope(OidcScopes.PROFILE)
-                .clientSettings(ClientSettings.builder().requireAuthorizationConsent(false).build())
+                .clientSettings(ClientSettings.builder().requireAuthorizationConsent(false  ).build())
                 .build();
 
         return new InMemoryRegisteredClientRepository(oidcClient);
