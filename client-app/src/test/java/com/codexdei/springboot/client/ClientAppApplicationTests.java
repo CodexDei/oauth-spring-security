@@ -1,4 +1,4 @@
-package com.codexdei.springboot.client.client_app;
+package com.codexdei.springboot.client;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

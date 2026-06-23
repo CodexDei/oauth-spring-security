@@ -13,9 +13,10 @@ spring:
             authorization-grant-type: authorization_code
             redirect-uri: "http://127.0.0.1:8080/authorized"
             scope:
-              -openid
-              -profile
-              -read
+              - openid
+              - profile
+              - read
+              - write
             client-name: client-app
         provider:
           spring:

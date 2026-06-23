@@ -1,10 +1,10 @@
-package com.codexdei.springboot.client.client_app.models;
+package com.codexdei.springboot.client.models;
 
 public class Message {
-
     private String text;
 
     public Message() {
+
     }
 
     public Message(String text) {
@@ -19,3 +19,4 @@ public class Message {
         this.text = text;
     }
 }
+
